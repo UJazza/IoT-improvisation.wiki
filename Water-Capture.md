@@ -22,3 +22,19 @@ Renk kartı resmi
 
 ## Water Capture taslak çizimi
 ![Water Capture taslak çizimi](http://www.teyid.org/ujazza/water-capture-2.png)
+
+***
+
+## Güncel çalışmalar
+
+Suda bulanıklığa neden olan maddeler; askıda maddeler, planktonlar ve diğer organik maddelerdir. Bulanıklık suyun optik özelliğini etkiler. [Bulanıklık ölçümünün temel prensibi](http://www.yesilaski.com/bulaniklik-analizi.html), numuneye gelen ışığın, bulanıklık tarafından absorbe edilmesine ve dağılmasına dayanır.
+
+[Yurtdışında yapılan güncel analiz çalışmaları belirlenen standartlar doğrultusunda ortaya çıkan cihazlar/ürünler](https://publiclab.org/wiki/water-sensors) kullanımı ile laboratuvar ortamında yapılmaktadır. [Her cihaz öncelikle benzer bir "kalibrasyon ayarı" yapıldıktan](https://www.youtube.com/watch?v=4277NIHZn68) sonra "bulanıklık analizi" edilmesi gereken suyun küçük şişelere alınmasıyla cihazdan veri alınmaktadır. Ülkemizde yapılan "bulanık testleri" de aynı işlemle laboratuvarlarda yapılmaktadır.
+
+[Bulanık sensörleri olarak tabir edilen bu cihazlarda](https://www.vernier.com/products/sensors/trb-bta/) NTU denilen "Nefelometrik Türbidite Birim" değeri kullanılmaktadır. [40 NTU hassasiyet değeri karşılığı 1'dir.](http://www.yesilaski.com/bulaniklik-analizi.html) Ve 100'e doğru büyüyen bu hassasiyet değeri "çok bulanık su" anlamına gelmektedir.
+
+Bu cihazlar, su kalitesi çalışmalarına ek olarak, aynı zamanda kimya ve biyoloji sınıflarında çökelti oluşumunu veya yosun ve maya popülasyonlarını izlemek için kullanılabilir. Bulanıklık Sensörü hızlı kalibrasyon için yüksek kaliteli Hach StablCal ™ 100 NTU standardı ve su numuneniz için yüksek dereceli cam küvet içerir.
+
+[Bazı cihazlar ise oldukça pahallıdır.](https://www.grainger.com/product/EXTECH-LCD-Turbidity-Meter-with-0-25KC71)
+
+> **Water Capture** laboratuvar ortamı gerektirmeyecek bir prensibe dayalı bir prototip oluşturma çalışmasıdır. Benzer çalışmalar yapılmış ya da yapılıyor ise bu sayfaya not edilecektir.
