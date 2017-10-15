@@ -33,8 +33,12 @@ Suda bulanıklığa neden olan maddeler; askıda maddeler, planktonlar ve diğer
 
 [Bulanık sensörleri olarak tabir edilen bu cihazlarda](https://www.vernier.com/products/sensors/trb-bta/) NTU denilen "Nefelometrik Türbidite Birim" değeri kullanılmaktadır. [40 NTU hassasiyet değeri karşılığı 1'dir.](http://www.yesilaski.com/bulaniklik-analizi.html) Ve 100'e doğru büyüyen bu hassasiyet değeri "çok bulanık su" anlamına gelmektedir.
 
+[İnsan gözü kabaca 5 veya 10 NTU'ya kadar bulanıklık seviyelerini tespit edebilir.](https://github.com/wash4all/open-turbidimeter-project#measuring-turbidity) Bulanıklıkları bundan daha düşük su numuneleri açık gözükebilir, ancak yine de dezenfeksiyon çabalarını etkilemek için yeterli miktarda kolloidal partiküller içerebilir ve ağır insan hastalıklarına neden olacak kadar yüksek miktarda kontaminant veya patojen taşıyabilir. Mevcut EPA yönetmelikleri, ABD'de konvansiyonel olarak işlemden geçirilmiş yüzey sularının belirli bir ay içindeki örneklerin sadece% 5'inde 0.3 NTU'dan daha yüksek bulanıklık gösterebileceğini ve hiçbir numunenin 1.0 NTU'dan daha yüksek bulanıklık gösterebileceğini şart koştuğu şart koşulmaktadır. Diğer ülkeler farklı standartlar kullanmaktadır ve Dünya Sağlık Örgütü (WHO) dezenfeksiyon öncesinde bulanıklık düzeylerinin 0,1 NTU'dan düşük olmasını önermektedir.
+
 Bu cihazlar, su kalitesi çalışmalarına ek olarak, aynı zamanda kimya ve biyoloji sınıflarında çökelti oluşumunu veya yosun ve maya popülasyonlarını izlemek için kullanılabilir. Bulanıklık Sensörü hızlı kalibrasyon için yüksek kaliteli Hach StablCal ™ 100 NTU standardı ve su numuneniz için yüksek dereceli cam küvet içerir.
 
 [Bazı cihazlar ise oldukça pahallıdır.](https://www.grainger.com/product/EXTECH-LCD-Turbidity-Meter-with-0-25KC71)
 
-> **Water Capture** laboratuvar ortamı gerektirmeyecek bir prensibe dayalı bir prototip oluşturma çalışmasıdır. Benzer çalışmalar yapılmış ya da yapılıyor ise bu sayfaya not edilecektir.
+**[Türbidimetre maliyetini aşağıya çekmek, yani daha az maliyetli bir yapı için açık kaynak kodlu farklı Github çalışmasında şu not belirtilmiştir:](https://github.com/wash4all/open-turbidimeter-project#goals-for-the-turbidimeter)** Tasarım hedeflerini karşılayan açık kaynaklı bir türbidimetre, EPA'nın sıkı teknik şartlarını tam olarak karşılamayacak, ancak kırsal ve küçük ölçekli su arıtma izleme durumunu gerçekçi bir maliyetle büyük bir gelişme sağlayacaktır.
+
+> **Water Capture** laboratuvar ortamı gerektirmeyecek bir prensibe dayalı bir prototip oluşturma çalışmasıdır.
