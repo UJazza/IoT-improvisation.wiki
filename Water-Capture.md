@@ -1,7 +1,7 @@
 # Water Capture
 Deniz suyu kirliliğini ölçümlemek için [farklı bir çok test](http://www.andanaliz.com/hizmetlerimiz/deniz-suyu-analizleri/) kullanılmaktadır. [Bulanıklık Analizi](http://www.yesilaski.com/bulaniklik-analizi.html) ise bunlardan bir tanesidir.
 
-**Water Capture** projesi deniz suyunu fotoğraflayarak, sayısal bir değere dönüştürecek ve anlık veriyi aktaracak bir IoT prototipleme çalışmasıdır.
+>**Water Capture** projesi deniz suyunu fotoğraflayarak, sayısal bir değere dönüştürecek ve anlık veriyi aktaracak bir IoT prototipleme çalışmasıdır.
 
 Water Capture adlı proje, _"denize kıyısı olan bir lokasyonda"_ insanların her gün sürekli birbirlerine _"Bugün deniz nasıl komşu? Gittiniz mi?"_ sorusuna verilen cevaplardan ilham almıştır. Cevap verecek komşu denize girmese bile cevabı ilk göz verisi olmaktadır. Yani bu soruya karşı insanların genel olarak verdiği cevaplar **gözleme dayalıdır.** _"Denize girmedim ama pırıl pırıl balıklar gözüküyordu."_ Veya _"Girmedim. Bugün deniz çok bulanıktı."_
 
