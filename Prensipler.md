@@ -15,6 +15,6 @@ Bulanıklık ölçütü sistemlerinin laboratuvar ölçüm cihazlarıyla aynı p
 ![Dinamik sistem](https://user-images.githubusercontent.com/32699246/31628188-9b96716c-b2b8-11e7-8727-a3393e4af724.jpg)
 ***
 ## Secchi Diski
-Bir diğer prensipte ölçüm yönteminde Denizin berraklığını ölçme yöntemi - bunun için kameradan uzakta bir nesne (secchi diski) denen bir nesnenin denizde ne kadar göründüğü ölçülüyor.
+Bir diğer prensipte ölçüm yönteminde Denizin berraklığını ölçme yöntemi - bunun için kameradan uzakta bir nesne (secchi diski) denen bir nesnenin denizde ne kadar göründüğü ölçülüyor. Bu noktada kameradan gerekli uzaklıkta bu nesneyi yerleştirip Denizin içinde ne kadar gözüktüğünü ölçümleyebiliriz.
 
 ![Secchi Diski](https://user-images.githubusercontent.com/32699246/31628429-51ed39dc-b2b9-11e7-8d86-173fc6da941b.jpg)
