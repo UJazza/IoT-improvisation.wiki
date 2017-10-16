@@ -6,8 +6,7 @@ Dijital kolorimetre emme spektrumu analiz etmek için ışık kaynağı olarak �
 
 Adından da anlaşılacağı gibi, portatif kolorimetre de kullanımı kolay ve her yerde, ne olursa olsun çevre koşullarının yapılabilir. Bu kolorimetre dalga boylarında geniş bir test edebilir ve her koşulda kullanıma hazırdır. Taşınabilir colorimeters su ve toprak özellikleri incelemek için kullanılır.
 
-### Diğer YouTube Filmleri:
-[Colormeter prensibi](https://www.youtube.com/watch?v=yTabfxvMdCM)
+[Colormeter prensibini anlatan kısa film](https://www.youtube.com/watch?v=yTabfxvMdCM)
 
 ***
 ## Dinamik Sistemler
