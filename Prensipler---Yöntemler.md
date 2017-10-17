@@ -22,6 +22,6 @@ Bir diğer prensipte ölçüm yönteminde Denizin berraklığını ölçme yönt
 ## SeaDAS
 [Uydu görüntüsü ile "bulanıklık" takip sistemi](https://www.nasa.gov/centers/goddard/news/topstory/2007/coastal_waters.html) oldukça ekonomik ve çok güncel bir yaklaşım olduğu anlaşılıyor. Aynı zamanda sadece belirli bir bölgeyi değil dünyanın her kıyısını veya gölünü temiz su açısından kontrol etmek artık ne kadar kolay hale gelmiş. 
 
-NASA'nın halka açık projeleri yanı sıra geliştiricilere açabileceği API (js, php etc) kaynağı olup olmadığına bir baktım. [SeaDAS](https://seadas.gsfc.nasa.gov/) adlı halka açık lisanslı bir programı bulunmaktadır.
+NASA'nın halka açık projeleri yanı sıra geliştiricilere açabileceği API (js, php etc) kaynağı olup olmadığına bir baktım. [SeaDAS](https://seadas.gsfc.nasa.gov/) adlı halka açık lisanslı bir programı bulunmaktadır. [Bu açık kaynak kodlu programın Github sayfası.](https://github.com/seadas/seadas)
 
 ***
